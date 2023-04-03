@@ -53,13 +53,7 @@ The Application is not tailored to comply with industry-specific regulations (He
 
 ## 5. USE OF DATA
 
-You acknowledge that Licensor will be able to access and adjust Your downloaded licensed Application content and Your personal information, and that Licensor's use of such material and information is subject to Your legal agreements with Licensor and Licensor's privacy policy: 🍓privacy policy link🍓.
-
-
-
-
-
-
+You acknowledge that Licensor will be able to access and adjust Your downloaded licensed Application content and Your personal information, and that Licensor's use of such material and information is subject to Your legal agreements with Licensor and Licensor's privacy policy.
 
 ## 6. USER GENERATED CONTRIBUTIONS
 
