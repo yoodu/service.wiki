@@ -4,7 +4,7 @@ Thank you for choosing to use service provided by WeiKun Fang ("**Company**," "*
 
 This privacy notice describes how we might use your information if you:
 
-- Download and use our mobile application — yoPhoto and yoRead
+- Download and use our mobile application — Including but not limited to the applications we have released, such as  YoPhoto, YoRead, TextGetter, OnePaste, YoTime, etc.
 - Engage with us in other related ways ― including any sales, marketing, or events
 
 In this privacy notice, if we refer to:
