@@ -13,7 +13,7 @@ All rights not expressly granted to You are reserved.
 
 ## **1.** THE APPLICATION
 
-Our applications including yoRead and yoPhoto (hereinafter: Application).
+Our applications Including but not limited to the applications we have released, such as  YoPhoto, YoRead, TextGetter, OnePaste, YoTime, etc., hereinafter referred to as "Application".
 
 The Application is not tailored to comply with industry-specific regulations (Health Insurance Portability and Accountability Act (HIPAA), Federal Information Security Management Act (FISMA), etc.), so if your interactions would be subjected to such laws, you may not use this Application. You may not use the Application in a way that would violate the Gramm-Leach-Bliley Act (GLBA).
 
